@@ -1,0 +1,20 @@
+export type Project = { title: string; type: "Business" | "Commerce" | "Platform" | "Website"; about: string; stack: string[]; repo: string; live?: string; preview: string }
+
+const v = (s: string) => `https://${s}.vercel.app`
+
+export const projects: Project[] = [
+  { title: "Neural Atlas", type: "Platform", about: "A learning platform with notes on machine learning, generative AI and neural networks.", stack: ["Next.js", "React", "MongoDB"], repo: "neural-atlas", live: v("neural-atlas-two"), preview: "/project-previews/neural-atlas.png" },
+  { title: "Quantum Terminal 2.0", type: "Platform", about: "An intelligence dashboard for financial markets, geopolitics and AI analytics.", stack: ["Next.js", "Prisma", "OpenAI", "Recharts"], repo: "quantumterminal2.0", live: v("quantumterminal2-0"), preview: "/project-previews/quantum-terminal.png" },
+  { title: "LearnHub", type: "Platform", about: "A course app for students, with sign-in and a database backend.", stack: ["Next.js", "Mongoose", "JWT"], repo: "learnhub", live: v("learnhub-pi-two"), preview: "/project-previews/learnhub.png" },
+  { title: "Voice Studio CRM", type: "Business", about: "Manages a call center team and its tasks, with reporting charts.", stack: ["Next.js", "Mongoose", "JWT", "Recharts"], repo: "call-center-crm", live: v("call-center-crm-liart"), preview: "/project-previews/voice-studio-crm.png" },
+  { title: "Real Estate Deal Admin", type: "Business", about: "Internal admin panel for sourcing and underwriting property deals.", stack: ["Next.js", "TypeScript"], repo: "realestateandlease", live: v("realestateandlease"), preview: "/project-previews/real-estate-deal-admin.png" },
+  { title: "Mountain Travels Dashboard", type: "Business", about: "Admin dashboard for a Pakistani travel business.", stack: ["Next.js", "Recharts"], repo: "rmc-dashboard", live: v("rmc-dashboard-opal"), preview: "/project-previews/mountain-travels-dashboard.png" },
+  { title: "Repair My Concrete", type: "Website", about: "A construction company's service site with a CMS and separate admin and user panels.", stack: ["Next.js", "Node.js", "MongoDB"], repo: "rmc", live: "https://rmc-five.vercel.app/", preview: "/project-previews/repair-my-concrete.png" },
+  { title: "Mobile Accessories", type: "Commerce", about: "Online shop with cart, checkout, and user and admin panels.", stack: ["Next.js", "React", "Tailwind"], repo: "mobile_accessories", live: v("mobile-accessories-chi"), preview: "/project-previews/mobile-accessories.png" },
+  { title: "Surgical Store", type: "Commerce", about: "Surgical supplies shop with cart, checkout, and user and admin panels.", stack: ["Next.js", "React", "Tailwind"], repo: "surgical-store", live: v("surgical-store"), preview: "/project-previews/surgical-store.png" },
+  { title: "A9 Mini Camera Store", type: "Commerce", about: "A product sales site for a compact camera in Pakistan.", stack: ["Next.js", "React"], repo: "primevision", live: v("primevision-chi"), preview: "/project-previews/a9-mini-camera.png" },
+  { title: "A Square Technologies", type: "Website", about: "A tech company site with 3D visuals and sign-in.", stack: ["Next.js", "Three.js", "Mongoose"], repo: "a-square-technologies-app", live: v("a-square-technologies-app"), preview: "/project-previews/a-square-technologies.png" },
+  { title: "Arc Tech", type: "Website", about: "Website for a software house in Islamabad.", stack: ["Next.js", "MongoDB", "Framer Motion"], repo: "arc-tech-website", live: v("arc-tech-tau"), preview: "/project-previews/arc-tech.png" },
+  { title: "Office Website", type: "Website", about: "A company website built with Next.js.", stack: ["Next.js", "React"], repo: "office-website", live: v("office-website-eta"), preview: "/project-previews/office-website.png" },
+  { title: "Tekken 8 Fan Site", type: "Website", about: "A fan website for the game Tekken 8.", stack: ["Next.js", "React"], repo: "tekken8web", live: v("tekken8web"), preview: "/project-previews/tekken-8-fan-site.png" },
+]

@@ -1,0 +1,291 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+.neon-portfolio {
+  --neon-violet: #8b5cf6;
+  --neon-cyan: #22d3ee;
+  --neon-pink: #f472b6;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(139, 92, 246, 0.16), transparent 28rem),
+    radial-gradient(circle at 85% 35%, rgba(34, 211, 238, 0.12), transparent 30rem),
+    #05050c;
+  color: #e2e8f0;
+}
+
+.neon-portfolio .neon-nav > div {
+  border: 1px solid rgba(34, 211, 238, 0.24);
+  background: rgba(7, 7, 18, 0.72);
+  box-shadow: 0 0 28px rgba(139, 92, 246, 0.16), inset 0 0 18px rgba(34, 211, 238, 0.04);
+}
+
+.neon-portfolio .neon-nav a,
+.neon-portfolio .neon-nav button {
+  color: #cbd5e1;
+}
+
+.neon-portfolio .neon-nav a:hover,
+.neon-portfolio .neon-nav button:hover {
+  color: #67e8f9;
+}
+
+.neon-hero {
+  background:
+    linear-gradient(rgba(139, 92, 246, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.08) 1px, transparent 1px),
+    radial-gradient(circle at 50% 40%, rgba(139, 92, 246, 0.18), transparent 36rem),
+    #05050c;
+  background-size: 54px 54px, 54px 54px, auto, auto;
+}
+
+.neon-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 20%, rgba(34, 211, 238, 0.06), transparent 62%);
+  animation: neon-sweep 7s ease-in-out infinite;
+}
+
+.neon-hero::after {
+  content: "";
+  position: absolute;
+  width: 18rem;
+  height: 18rem;
+  top: 18%;
+  left: 10%;
+  border-radius: 9999px;
+  background: rgba(244, 114, 182, 0.12);
+  filter: blur(70px);
+  animation: neon-float 8s ease-in-out infinite;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 35% 35%, rgba(34, 211, 238, 0.28), transparent 42%),
+    radial-gradient(circle at 65% 65%, rgba(244, 114, 182, 0.26), transparent 45%);
+  filter: blur(42px);
+  animation: neon-float 9s ease-in-out infinite;
+}
+
+.hero-glass-card {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.88), rgba(8, 8, 17, 0.78));
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.5),
+    0 0 42px rgba(34, 211, 238, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.hero-glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, rgba(139, 92, 246, 0.1), transparent 35%, rgba(34, 211, 238, 0.08));
+}
+
+.neon-title {
+  background: linear-gradient(90deg, #c4b5fd, #22d3ee, #f472b6, #c4b5fd);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(139, 92, 246, 0.35));
+  animation: neon-rgb 7s linear infinite;
+}
+
+.neon-portfolio .neon-section,
+.neon-portfolio .neon-project-section,
+.neon-portfolio .neon-footer {
+  background: #080811;
+  border-color: rgba(139, 92, 246, 0.16);
+}
+
+.neon-portfolio .neon-project-section {
+  background:
+    radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.12), transparent 26rem),
+    #070710;
+}
+
+.neon-portfolio h2,
+.neon-portfolio h3,
+.neon-portfolio h4,
+.neon-portfolio .text-slate-900 {
+  color: #f8fafc;
+}
+
+.neon-portfolio p,
+.neon-portfolio .text-slate-600,
+.neon-portfolio .text-slate-500 {
+  color: #94a3b8;
+}
+
+.neon-portfolio .neon-project-card,
+.neon-portfolio #skills [class*="bg-white"],
+.neon-portfolio #testimonials [class*="bg-white"] {
+  border-color: rgba(139, 92, 246, 0.22);
+  background: rgba(13, 13, 27, 0.92);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.38);
+}
+
+.neon-project-card {
+  position: relative;
+  isolation: isolate;
+}
+
+.neon-project-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  background: linear-gradient(120deg, var(--neon-violet), var(--neon-cyan), var(--neon-pink), var(--neon-violet));
+  background-size: 300% 300%;
+  opacity: 0;
+  transition: opacity 250ms ease;
+  animation: neon-rgb 5s linear infinite;
+}
+
+.neon-project-card:hover {
+  border-color: transparent;
+  box-shadow: 0 0 36px rgba(34, 211, 238, 0.16), 0 22px 55px rgba(0, 0, 0, 0.5);
+  transform: translateY(-8px);
+}
+
+.neon-project-card:hover::before {
+  opacity: 0.7;
+}
+
+.neon-project-card > div:first-child {
+  border-bottom: 1px solid rgba(34, 211, 238, 0.14);
+}
+
+.neon-portfolio button,
+.neon-portfolio [role="button"] {
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.12);
+}
+
+.neon-portfolio .neon-footer p {
+  color: #64748b;
+}
+
+@keyframes neon-rgb {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+@keyframes neon-sweep {
+  0%, 100% { transform: translateX(-35%); opacity: 0.35; }
+  50% { transform: translateX(35%); opacity: 1; }
+}
+
+@keyframes neon-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(5rem, 4rem, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neon-hero::before,
+  .neon-hero::after,
+  .hero-glow,
+  .neon-title,
+  .neon-project-card::before {
+    animation: none;
+  }
+
+  .neon-project-card:hover {
+    transform: none;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
